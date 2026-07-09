@@ -1,0 +1,34 @@
+[
+    {
+        "question": "What is CodeAlpha?",
+        "answer": "CodeAlpha is a software development company that provides internship opportunities."
+    },
+    {
+        "question": "How many tasks should I complete?",
+        "answer": "You need to complete at least two tasks to receive the internship certificate."
+    },
+    {
+        "question": "How do I submit my project?",
+        "answer": "Upload your project to GitHub and submit the GitHub link through the submission form."
+    },
+    {
+        "question": "Will I get a certificate?",
+        "answer": "Yes, after successfully completing the required tasks."
+    },
+    {
+        "question": "What language should I use?",
+        "answer": "Python is recommended for AI internship tasks."
+    },
+    {
+        "question": "What is Artificial Intelligence?",
+        "answer": "Artificial Intelligence is the simulation of human intelligence by machines."
+    },
+    {
+        "question": "What is Machine Learning?",
+        "answer": "Machine Learning is a branch of AI that enables computers to learn from data."
+    },
+    {
+        "question": "What is Python?",
+        "answer": "Python is a popular programming language used in AI, Machine Learning, and Web Development."
+    }
+]
